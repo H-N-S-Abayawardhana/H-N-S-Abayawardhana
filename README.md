@@ -20,8 +20,8 @@
 ### 👨‍💻 About Me
 
 - 🔭 Currently working on: **Full Stack Web Applications**
-- 🎓 Pursuing **BSc (Hons) in Information Technology @ SLIIT**
-- 🤝 Open to collaborations on: **NextJS, MERN, React Native, Flutter, .NET projects**
+- 🎓 Graduated **BSc (Hons) in Information Technology @ SLIIT**
+- 🤝 Open to collaborations on: **NextJS, React, React Native, Express**
 - 💬 Ask me about: **Web, Desktop, and Mobile App Development**
 - 📧 Reach me at: **hnsabayawardhana@gmail.com** 
 - 🔗 GitHub: [github.com/H-N-S-Abayawardhana](https://github.com/H-N-S-Abayawardhana)
